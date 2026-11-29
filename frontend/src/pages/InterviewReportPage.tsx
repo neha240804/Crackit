@@ -90,7 +90,7 @@ export function InterviewReportPage() {
 
       {r && (
         <div className="space-y-16">
-          <blockquote className="rounded-2xl border border-brand-200 bg-brand-50 px-6 py-5 font-serif text-xl leading-relaxed text-ink-700 sm:px-8 sm:py-6 sm:text-2xl">
+          <blockquote className="rounded-2xl border border-brand-200 bg-brand-50 px-6 py-5 font-serif text-base leading-relaxed text-ink-700 sm:px-8 sm:py-6 sm:text-lg">
             {r.summary}
           </blockquote>
 
